@@ -23,7 +23,7 @@ Celem projektu jest zaprojektowanie i skonfigurowanie sieci komputerowej w Cisco
 4. Uruchom symulację i przetestuj łączność między działami przy użyciu polecenia `ping`.
 
 ## Struktura projektu
-- `project.pkt` – główny plik projektu w Cisco Packet Tracer.
+- `Simple Office Networking Project #1.pkt` – główny plik projektu w Cisco Packet Tracer.
 - `README.txt` – dokumentacja projektu.
 - `network_diagram.png` – diagram przedstawiający topologię sieci.:contentReference[oaicite:39]{index=39}
 
