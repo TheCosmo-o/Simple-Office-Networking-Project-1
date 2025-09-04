@@ -1,4 +1,4 @@
-##Simple Office Networking Project #1
+## Simple Office Networking Project #1
 
 ## Opis projektu
 Celem projektu jest zaprojektowanie i skonfigurowanie sieci komputerowej w Cisco Packet Tracer, która połączy działy **ACCOUNT** i **DELIVERY**. Projekt spełnia następujące wymagania:
